@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Resultado</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+<h2>Resultado</h2>
+<p id="res"></p>
+<canvas id="grafico" width="300" height="200"></canvas>
+<p class="sub">Este resultado é informativo e não substitui consulta médica.</p>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script>
+const r = parseInt(localStorage.getItem("score")||0);
+let txt = r<10?"Leve":r<20?"Moderado":"Elevado";
+document.getElementById("res").innerText = "Classificação: "+txt;
+new Chart(document.getElementById("grafico"),{
+ type:"bar",
+ data:{labels:["Resultado"],datasets:[{data:[r],backgroundColor:[r<10?"green":r<20?"orange":"red"]}]}
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,4 @@
+body{font-family:Arial;background:#f2f6ff}
+.container{max-width:700px;margin:40px auto;background:#fff;padding:30px;border-radius:12px}
+.btn{display:inline-block;margin:10px 0;padding:12px 20px;background:#2b4eff;color:#fff;text-decoration:none;border-radius:8px}
+.sub{color:#555;font-size:14px}
